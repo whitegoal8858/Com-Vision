@@ -1,0 +1,56 @@
+agent:
+  max_steps: 100
+  default_confidence: 0.75
+  retry_limit: 3
+  reassess_on_failure: true
+
+mouse:
+  smooth_movement: true
+  movement_duration: 0.12
+  movement_jitter: 0.5
+  click_delay: 0.03
+  double_click_interval: 0.15
+  drag_duration: 0.25
+  scroll_speed: 100
+  action_delay: 0.04
+
+keyboard:
+  typing_delay: 0.015
+  hotkey_delay: 0.04
+
+screen:
+  screenshot_interval: 0.5
+  high_resolution_on_uncertainty: true
+  downscale_factor: 0.5
+  multi_monitor_support: true
+
+browser:
+  enabled: true
+  prefer_dom: true
+  headless: false
+  timeout_ms: 10000
+  profile_directory: "Default"
+  auto_select_profile: true
+
+desktop:
+  focus_delay: 0.08
+  window_wait_timeout: 3.0
+
+safety:
+  require_approval_for_sensitive_actions: true
+  failsafe_corner_enabled: true
+  dangerous_actions:
+    - "delete_file"
+    - "format_disk"
+    - "financial_transaction"
+    - "change_password"
+    - "send_email"
+    - "purchase"
+
+logging:
+  enabled: true
+  level: "INFO"
+  replay_mode: true
+  replay_dir: "replays"
+  retention_days: 7
+  local_only: true

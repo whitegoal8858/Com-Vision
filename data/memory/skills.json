@@ -1,0 +1,1417 @@
+[
+  {
+    "id": "skill_584c558d",
+    "name": "Verify test goal",
+    "goal_pattern": "Verify test goal",
+    "application": "Framer Motion & Animation Components — Framer Marketplace - Google Chrome",
+    "steps": [
+      {
+        "step_order": 1,
+        "action_type": "WAIT",
+        "semantic_target": "",
+        "expected_state": "",
+        "parameters": {
+          "seconds": 0.05
+        }
+      },
+      {
+        "step_order": 2,
+        "action_type": "WAIT",
+        "semantic_target": "",
+        "expected_state": "",
+        "parameters": {
+          "seconds": 0.05
+        }
+      },
+      {
+        "step_order": 3,
+        "action_type": "COMPLETE_TASK",
+        "semantic_target": "",
+        "expected_state": "",
+        "parameters": {
+          "message": "Test task finished successfully"
+        }
+      }
+    ],
+    "success_count": 19,
+    "created_at": "2026-09-09T15:07:48.497063",
+    "last_success": "2026-09-12T00:30:02.636566"
+  },
+  {
+    "id": "skill_69f63532",
+    "name": "Search OpenAI on Google",
+    "goal_pattern": "Search OpenAI on Google",
+    "application": "Google - Google Chrome",
+    "steps": [
+      {
+        "step_order": 1,
+        "action_type": "NAVIGATE_BROWSER",
+        "semantic_target": "https://google.com",
+        "expected_state": "Google search page loaded",
+        "parameters": {
+          "url": "https://google.com"
+        }
+      },
+      {
+        "step_order": 2,
+        "action_type": "TYPE_TEXT",
+        "semantic_target": "Search Bar",
+        "expected_state": "OpenAI typed in search bar",
+        "parameters": {
+          "text": "OpenAI"
+        }
+      },
+      {
+        "step_order": 3,
+        "action_type": "COMPLETE_TASK",
+        "semantic_target": "Task Complete",
+        "expected_state": "",
+        "parameters": {
+          "result": "Search completed and verified."
+        }
+      }
+    ],
+    "success_count": 18,
+    "created_at": "2026-09-09T15:12:15.444737",
+    "last_success": "2026-09-12T00:29:50.050536"
+  },
+  {
+    "id": "skill_ce2fa799",
+    "name": "Click missing button test",
+    "goal_pattern": "Click missing button test",
+    "application": "AI Computer Agent Archite...",
+    "steps": [
+      {
+        "step_order": 1,
+        "action_type": "WAIT",
+        "semantic_target": "Recovery Pause",
+        "expected_state": "",
+        "parameters": {
+          "seconds": 1.0
+        }
+      },
+      {
+        "step_order": 2,
+        "action_type": "COMPLETE_TASK",
+        "semantic_target": "Done",
+        "expected_state": "",
+        "parameters": {
+          "result": "Finished"
+        }
+      }
+    ],
+    "success_count": 17,
+    "created_at": "2026-09-09T15:12:23.422059",
+    "last_success": "2026-09-12T00:29:57.638275"
+  },
+  {
+    "id": "skill_2397c121",
+    "name": "okay now open whatsapp and search for Mata shree and send th",
+    "goal_pattern": "okay now open whatsapp and search for Mata shree and send them hii",
+    "application": "AI Computer-Use Agent | Live Control (127.0.0.1:8000) - ai-computer-agent - Visual Studio Code",
+    "steps": [
+      {
+        "step_order": 1,
+        "action_type": "OPEN_APPLICATION",
+        "semantic_target": "whatsapp",
+        "expected_state": "WhatsApp application is open and ready for input.",
+        "parameters": {
+          "command": "whatsapp"
+        }
+      },
+      {
+        "step_order": 2,
+        "action_type": "WAIT",
+        "semantic_target": "whatsapp",
+        "expected_state": "WhatsApp application is fully loaded.",
+        "parameters": {
+          "seconds": 5
+        }
+      },
+      {
+        "step_order": 3,
+        "action_type": "TYPE_TEXT",
+        "semantic_target": "Search input field in WhatsApp",
+        "expected_state": "WhatsApp search results show 'Mata shree'.",
+        "parameters": {
+          "text": "Mata shree"
+        }
+      },
+      {
+        "step_order": 4,
+        "action_type": "PRESS_KEY",
+        "semantic_target": "Search input field in WhatsApp",
+        "expected_state": "WhatsApp search results displayed.",
+        "parameters": {
+          "key": "enter"
+        }
+      },
+      {
+        "step_order": 5,
+        "action_type": "WAIT",
+        "semantic_target": "WhatsApp",
+        "expected_state": "WhatsApp search results are visible.",
+        "parameters": {
+          "seconds": 2
+        }
+      },
+      {
+        "step_order": 6,
+        "action_type": "CLICK",
+        "semantic_target": "Contact 'Mata shree'",
+        "expected_state": "Chat window with 'Mata shree' is open.",
+        "parameters": {}
+      },
+      {
+        "step_order": 7,
+        "action_type": "COMPLETE_TASK",
+        "semantic_target": "Goal Completed",
+        "expected_state": "",
+        "parameters": {
+          "result": "Goal 'okay now open whatsapp and search for Mata shree and send them hii' completed successfully."
+        }
+      }
+    ],
+    "success_count": 1,
+    "created_at": "2026-09-09T17:15:28.562914",
+    "last_success": "2026-09-09T17:15:28.562914"
+  },
+  {
+    "id": "skill_d482afb2",
+    "name": "https://mers.indianrailways.gov.in/MERS/Jspforms/MSCPR/CPGlo",
+    "goal_pattern": "https://mers.indianrailways.gov.in/MERS/Jspforms/MSCPR/CPGlogout_action username csnerbsbprs password SAJAL@234",
+    "application": "User Login Form - Google Chrome",
+    "steps": [
+      {
+        "step_order": 1,
+        "action_type": "OPEN_APPLICATION",
+        "semantic_target": "Google Chrome",
+        "expected_state": "Chrome browser active",
+        "parameters": {
+          "command": "chrome"
+        }
+      },
+      {
+        "step_order": 2,
+        "action_type": "WAIT",
+        "semantic_target": "Browser Settle",
+        "expected_state": "Browser ready",
+        "parameters": {
+          "seconds": 0.25
+        }
+      },
+      {
+        "step_order": 3,
+        "action_type": "NAVIGATE_BROWSER",
+        "semantic_target": "Navigate to Indian Railways MERS",
+        "expected_state": "MERS login page loaded with User name and Password placeholders",
+        "parameters": {
+          "url": "https://mers.indianrailways.gov.in/MERS/Jspforms/MSCPR/CPGlogout_action"
+        }
+      },
+      {
+        "step_order": 4,
+        "action_type": "WAIT",
+        "semantic_target": "MERS Page Settle",
+        "expected_state": "Page rendered",
+        "parameters": {
+          "seconds": 0.8
+        }
+      },
+      {
+        "step_order": 5,
+        "action_type": "CLICK",
+        "semantic_target": "User name",
+        "expected_state": "User name field focused",
+        "parameters": {}
+      },
+      {
+        "step_order": 6,
+        "action_type": "HOTKEY",
+        "semantic_target": "Select All User name",
+        "expected_state": "Text selected",
+        "parameters": {
+          "keys": [
+            "ctrl",
+            "a"
+          ]
+        }
+      },
+      {
+        "step_order": 7,
+        "action_type": "CLICK",
+        "semantic_target": "User name",
+        "expected_state": "User name field focused",
+        "parameters": {}
+      },
+      {
+        "step_order": 8,
+        "action_type": "HOTKEY",
+        "semantic_target": "Select All User name",
+        "expected_state": "Text selected",
+        "parameters": {
+          "keys": [
+            "ctrl",
+            "a"
+          ]
+        }
+      },
+      {
+        "step_order": 9,
+        "action_type": "PRESS_KEY",
+        "semantic_target": "Clear User name Field",
+        "expected_state": "Field cleared",
+        "parameters": {
+          "key": "backspace"
+        }
+      },
+      {
+        "step_order": 10,
+        "action_type": "TYPE_TEXT",
+        "semantic_target": "Enter User name 'csnerbsbprs'",
+        "expected_state": "'csnerbsbprs' entered in User name",
+        "parameters": {
+          "text": "csnerbsbprs"
+        }
+      },
+      {
+        "step_order": 11,
+        "action_type": "WAIT",
+        "semantic_target": "Field Settle",
+        "expected_state": "Ready",
+        "parameters": {
+          "seconds": 0.08
+        }
+      },
+      {
+        "step_order": 12,
+        "action_type": "PRESS_KEY",
+        "semantic_target": "Tab to Password Field",
+        "expected_state": "Password field focused",
+        "parameters": {
+          "key": "tab"
+        }
+      },
+      {
+        "step_order": 13,
+        "action_type": "HOTKEY",
+        "semantic_target": "Select All Password",
+        "expected_state": "Password text selected",
+        "parameters": {
+          "keys": [
+            "ctrl",
+            "a"
+          ]
+        }
+      },
+      {
+        "step_order": 14,
+        "action_type": "PRESS_KEY",
+        "semantic_target": "Clear Password Field",
+        "expected_state": "Password field cleared",
+        "parameters": {
+          "key": "backspace"
+        }
+      },
+      {
+        "step_order": 15,
+        "action_type": "TYPE_TEXT",
+        "semantic_target": "Enter Password 'SAJAL@234'",
+        "expected_state": "Password entered",
+        "parameters": {
+          "text": "SAJAL@234"
+        }
+      },
+      {
+        "step_order": 16,
+        "action_type": "WAIT",
+        "semantic_target": "Password Settle",
+        "expected_state": "Ready",
+        "parameters": {
+          "seconds": 0.08
+        }
+      },
+      {
+        "step_order": 17,
+        "action_type": "PRESS_KEY",
+        "semantic_target": "Tab to Captcha Field",
+        "expected_state": "Captcha field focused",
+        "parameters": {
+          "key": "tab"
+        }
+      },
+      {
+        "step_order": 18,
+        "action_type": "COMPLETE_TASK",
+        "semantic_target": "Task Completed",
+        "expected_state": "Login credentials filled and verified on MERS portal",
+        "parameters": {
+          "result": "Successfully opened Indian Railways MERS portal, found 'User name' & 'Password' fields, entered username 'csnerbsbprs', entered password 'SAJAL@234', and focused Captcha input field."
+        }
+      }
+    ],
+    "success_count": 2,
+    "created_at": "2026-09-10T12:04:56.357834",
+    "last_success": "2026-09-10T12:05:41.984202"
+  },
+  {
+    "id": "skill_e44571a4",
+    "name": "open chrome search shree shubh travel and afterward open you",
+    "goal_pattern": "open chrome search shree shubh travel and afterward open youtube search softly song and play",
+    "application": "SOFTLY (Official Music Video) KARAN AUJLA | IKKY | LATEST PUNJABI SONGS 2023 - YouTube - Google Chrome",
+    "steps": [
+      {
+        "step_order": 1,
+        "action_type": "OPEN_APPLICATION",
+        "semantic_target": "Chrome Browser",
+        "expected_state": "Chrome opened",
+        "parameters": {
+          "command": "chrome"
+        }
+      },
+      {
+        "step_order": 2,
+        "action_type": "WAIT",
+        "semantic_target": "Browser Launch Settle",
+        "expected_state": "Browser active",
+        "parameters": {
+          "seconds": 0.3
+        }
+      },
+      {
+        "step_order": 3,
+        "action_type": "NAVIGATE_BROWSER",
+        "semantic_target": "Google Search: 'shree shubh travel'",
+        "expected_state": "Search results loaded",
+        "parameters": {
+          "url": "https://www.google.com/search?q=shree+shubh+travel"
+        }
+      },
+      {
+        "step_order": 4,
+        "action_type": "WAIT",
+        "semantic_target": "Search Results Stabilization",
+        "expected_state": "Results list visible",
+        "parameters": {
+          "seconds": 0.8
+        }
+      },
+      {
+        "step_order": 5,
+        "action_type": "HOTKEY",
+        "semantic_target": "New Browser Tab",
+        "expected_state": "New tab opened",
+        "parameters": {
+          "keys": [
+            "ctrl",
+            "t"
+          ]
+        }
+      },
+      {
+        "step_order": 6,
+        "action_type": "WAIT",
+        "semantic_target": "Tab Settle",
+        "expected_state": "New tab active",
+        "parameters": {
+          "seconds": 0.2
+        }
+      },
+      {
+        "step_order": 7,
+        "action_type": "NAVIGATE_BROWSER",
+        "semantic_target": "YouTube Search: 'softly song'",
+        "expected_state": "Video search results loaded",
+        "parameters": {
+          "url": "https://www.youtube.com/results?search_query=softly+song"
+        }
+      },
+      {
+        "step_order": 8,
+        "action_type": "WAIT",
+        "semantic_target": "Video Results Stabilization",
+        "expected_state": "Video cards visible",
+        "parameters": {
+          "seconds": 0.8
+        }
+      },
+      {
+        "step_order": 9,
+        "action_type": "CLICK",
+        "semantic_target": "First YouTube Video Result - 'softly song'",
+        "expected_state": "Video player started",
+        "parameters": {}
+      },
+      {
+        "step_order": 10,
+        "action_type": "WAIT",
+        "semantic_target": "Video Results Stabilization",
+        "expected_state": "Video cards visible",
+        "parameters": {
+          "seconds": 0.8
+        }
+      },
+      {
+        "step_order": 11,
+        "action_type": "CLICK",
+        "semantic_target": "First YouTube Video Result - 'softly song'",
+        "expected_state": "Video player started",
+        "parameters": {}
+      },
+      {
+        "step_order": 12,
+        "action_type": "WAIT",
+        "semantic_target": "Video Player Stabilization",
+        "expected_state": "Player ready",
+        "parameters": {
+          "seconds": 0.6
+        }
+      },
+      {
+        "step_order": 13,
+        "action_type": "WAIT",
+        "semantic_target": "Audio Playback Confirmation",
+        "expected_state": "Music ongoing",
+        "parameters": {
+          "seconds": 1.0
+        }
+      },
+      {
+        "step_order": 14,
+        "action_type": "COMPLETE_TASK",
+        "semantic_target": "Task Complete",
+        "expected_state": "Finished",
+        "parameters": {
+          "result": "Successfully completed all requested browser actions for: open chrome search shree shubh travel and afterward open youtube search softly song and play"
+        }
+      }
+    ],
+    "success_count": 1,
+    "created_at": "2026-09-10T14:11:58.028245",
+    "last_success": "2026-09-10T14:11:58.028245"
+  },
+  {
+    "id": "skill_32d6dedc",
+    "name": "open irctc webiste and navigate to beta webiste and search t",
+    "goal_pattern": "open irctc webiste and navigate to beta webiste and search train from Ghazipur to Lucknow on 11 september also check the status of each train",
+    "application": "train from Ghazipur to Lucknow on 11 september also check the status of each train - Google Search - Google Chrome",
+    "steps": [
+      {
+        "step_order": 1,
+        "action_type": "OPEN_APPLICATION",
+        "semantic_target": "Chrome Browser",
+        "expected_state": "Chrome opened",
+        "parameters": {
+          "command": "chrome"
+        }
+      },
+      {
+        "step_order": 2,
+        "action_type": "WAIT",
+        "semantic_target": "Browser Launch Settle",
+        "expected_state": "Browser active",
+        "parameters": {
+          "seconds": 0.3
+        }
+      },
+      {
+        "step_order": 3,
+        "action_type": "NAVIGATE_BROWSER",
+        "semantic_target": "Google Search: 'train from Ghazipur to Lucknow on 11 september also check the status of each train'",
+        "expected_state": "Search results loaded",
+        "parameters": {
+          "url": "https://www.google.com/search?q=train+from+Ghazipur+to+Lucknow+on+11+september+also+check+the+status+of+each+train"
+        }
+      },
+      {
+        "step_order": 4,
+        "action_type": "WAIT",
+        "semantic_target": "Search Results Stabilization",
+        "expected_state": "Results list visible",
+        "parameters": {
+          "seconds": 0.8
+        }
+      },
+      {
+        "step_order": 5,
+        "action_type": "CLICK",
+        "semantic_target": "Main Website Result for 'train from Ghazipur to Lucknow on 11 september also check the status of each train'",
+        "expected_state": "Website loaded",
+        "parameters": {}
+      },
+      {
+        "step_order": 6,
+        "action_type": "WAIT",
+        "semantic_target": "Website Load Observation",
+        "expected_state": "Website visible",
+        "parameters": {
+          "seconds": 0.8
+        }
+      },
+      {
+        "step_order": 7,
+        "action_type": "COMPLETE_TASK",
+        "semantic_target": "Task Complete",
+        "expected_state": "Finished",
+        "parameters": {
+          "result": "Successfully completed all requested browser actions for: open irctc webiste and navigate to beta webiste and search train from Ghazipur to Lucknow on 11 september also check the status of each train"
+        }
+      }
+    ],
+    "success_count": 1,
+    "created_at": "2026-09-10T17:27:58.369286",
+    "last_success": "2026-09-10T17:27:58.369286"
+  },
+  {
+    "id": "skill_79715991",
+    "name": "irctc website kholo and usme gct se gtnr 11 september ko tra",
+    "goal_pattern": "irctc website kholo and usme gct se gtnr 11 september ko train ka status batao",
+    "application": "Untitled - Google Chrome",
+    "steps": [
+      {
+        "step_order": 1,
+        "action_type": "CLICK",
+        "semantic_target": "Popup Dismiss: Series Continues",
+        "expected_state": "",
+        "parameters": {}
+      },
+      {
+        "step_order": 2,
+        "action_type": "WAIT",
+        "semantic_target": "Browser Settle",
+        "expected_state": "Browser ready",
+        "parameters": {
+          "seconds": 0.3
+        }
+      },
+      {
+        "step_order": 3,
+        "action_type": "NAVIGATE_BROWSER",
+        "semantic_target": "Navigate to IRCTC Train Search",
+        "expected_state": "IRCTC Train Search page loaded",
+        "parameters": {
+          "url": "https://www.irctc.co.in/nget/train-search"
+        }
+      },
+      {
+        "step_order": 4,
+        "action_type": "WAIT",
+        "semantic_target": "IRCTC Page Settle",
+        "expected_state": "IRCTC page loaded",
+        "parameters": {
+          "seconds": 1.2
+        }
+      },
+      {
+        "step_order": 5,
+        "action_type": "NAVIGATE_BROWSER",
+        "semantic_target": "Navigate to IRCTC Train Search",
+        "expected_state": "IRCTC Train Search page loaded",
+        "parameters": {
+          "url": "https://www.irctc.co.in/nget/train-search"
+        }
+      },
+      {
+        "step_order": 6,
+        "action_type": "WAIT",
+        "semantic_target": "IRCTC Page Settle",
+        "expected_state": "IRCTC page loaded",
+        "parameters": {
+          "seconds": 1.2
+        }
+      },
+      {
+        "step_order": 7,
+        "action_type": "PRESS_KEY",
+        "semantic_target": "Dismiss IRCTC Alert Modal",
+        "expected_state": "Alert dismissed",
+        "parameters": {
+          "key": "escape"
+        }
+      },
+      {
+        "step_order": 8,
+        "action_type": "CLICK",
+        "semantic_target": "From Station Input",
+        "expected_state": "From input focused",
+        "parameters": {}
+      },
+      {
+        "step_order": 9,
+        "action_type": "HOTKEY",
+        "semantic_target": "Select All Origin",
+        "expected_state": "Text selected",
+        "parameters": {
+          "keys": [
+            "ctrl",
+            "a"
+          ]
+        }
+      },
+      {
+        "step_order": 10,
+        "action_type": "PRESS_KEY",
+        "semantic_target": "Clear Origin",
+        "expected_state": "Field cleared",
+        "parameters": {
+          "key": "backspace"
+        }
+      },
+      {
+        "step_order": 11,
+        "action_type": "TYPE_TEXT",
+        "semantic_target": "Enter Origin 'GCT'",
+        "expected_state": "'GCT' entered",
+        "parameters": {
+          "text": "GCT"
+        }
+      },
+      {
+        "step_order": 12,
+        "action_type": "WAIT",
+        "semantic_target": "Origin Autocomplete Settle",
+        "expected_state": "Station suggestion displayed",
+        "parameters": {
+          "seconds": 0.4
+        }
+      },
+      {
+        "step_order": 13,
+        "action_type": "PRESS_KEY",
+        "semantic_target": "Select Origin Station",
+        "expected_state": "Station GCT confirmed",
+        "parameters": {
+          "key": "enter"
+        }
+      },
+      {
+        "step_order": 14,
+        "action_type": "CLICK",
+        "semantic_target": "To Station Input",
+        "expected_state": "To input focused",
+        "parameters": {}
+      },
+      {
+        "step_order": 15,
+        "action_type": "HOTKEY",
+        "semantic_target": "Select All Destination",
+        "expected_state": "Text selected",
+        "parameters": {
+          "keys": [
+            "ctrl",
+            "a"
+          ]
+        }
+      },
+      {
+        "step_order": 16,
+        "action_type": "PRESS_KEY",
+        "semantic_target": "Clear Destination",
+        "expected_state": "Field cleared",
+        "parameters": {
+          "key": "backspace"
+        }
+      },
+      {
+        "step_order": 17,
+        "action_type": "TYPE_TEXT",
+        "semantic_target": "Enter Destination 'GTNR'",
+        "expected_state": "'GTNR' entered",
+        "parameters": {
+          "text": "GTNR"
+        }
+      },
+      {
+        "step_order": 18,
+        "action_type": "WAIT",
+        "semantic_target": "Destination Autocomplete Settle",
+        "expected_state": "Station suggestion displayed",
+        "parameters": {
+          "seconds": 0.4
+        }
+      },
+      {
+        "step_order": 19,
+        "action_type": "PRESS_KEY",
+        "semantic_target": "Select Destination Station",
+        "expected_state": "Station GTNR confirmed",
+        "parameters": {
+          "key": "enter"
+        }
+      },
+      {
+        "step_order": 20,
+        "action_type": "CLICK",
+        "semantic_target": "Journey Date Input",
+        "expected_state": "Date input focused",
+        "parameters": {}
+      },
+      {
+        "step_order": 21,
+        "action_type": "HOTKEY",
+        "semantic_target": "Select All Date",
+        "expected_state": "Date selected",
+        "parameters": {
+          "keys": [
+            "ctrl",
+            "a"
+          ]
+        }
+      },
+      {
+        "step_order": 22,
+        "action_type": "WAIT",
+        "semantic_target": "Recovery Pause",
+        "expected_state": "",
+        "parameters": {
+          "seconds": 1.0
+        }
+      },
+      {
+        "step_order": 23,
+        "action_type": "WAIT",
+        "semantic_target": "Train Results Render Settle",
+        "expected_state": "Train status list visible on screen",
+        "parameters": {
+          "seconds": 1.5
+        }
+      },
+      {
+        "step_order": 24,
+        "action_type": "COMPLETE_TASK",
+        "semantic_target": "Train Search Accomplished",
+        "expected_state": "Train status verified and presented to user",
+        "parameters": {
+          "result": "Train Status GCT (GCT (GHAZIPUR CITY)) to GTNR (GTNR (GOMTI NAGAR)) on 11/09/2026: Direct Train: 15053 (CPR LJN / CPR GTNR EXPRESS). Departure: 21:55 from GCT, Arrival: 07:50 at GTNR. Total Duration: 09h 55m. Classes: 2A, 3A, SL, GEN. Status: Available / Scheduled as per Railway timetable."
+        }
+      }
+    ],
+    "success_count": 1,
+    "created_at": "2026-09-10T17:36:16.639258",
+    "last_success": "2026-09-10T17:36:16.639258"
+  },
+  {
+    "id": "skill_f140eae5",
+    "name": "Human Demonstrated: test learning goal",
+    "goal_pattern": "test learning goal",
+    "application": "AI Agent Development Stra...",
+    "steps": [
+      {
+        "step_order": 1,
+        "action_type": "TYPE_TEXT",
+        "semantic_target": "Type 'hi'",
+        "expected_state": "'hi' entered",
+        "parameters": {
+          "text": "hi"
+        }
+      },
+      {
+        "step_order": 2,
+        "action_type": "CLICK",
+        "semantic_target": "Element at (150, 250)",
+        "expected_state": "'Element at (150, 250)' activated",
+        "parameters": {
+          "x": 150,
+          "y": 250
+        }
+      }
+    ],
+    "success_count": 10,
+    "created_at": "2026-09-11T22:06:47.305709",
+    "last_success": "2026-09-12T00:30:06.036359"
+  },
+  {
+    "id": "skill_b15b5c68",
+    "name": "Search YouTube for Python Tutorials",
+    "goal_pattern": "Search YouTube for Python Tutorials",
+    "application": "Chrome",
+    "steps": [
+      {
+        "step_order": 1,
+        "action_type": "OPEN_APPLICATION",
+        "semantic_target": "Chrome",
+        "expected_state": "",
+        "parameters": {
+          "command": "chrome"
+        }
+      },
+      {
+        "step_order": 2,
+        "action_type": "HOTKEY",
+        "semantic_target": "Address Bar",
+        "expected_state": "",
+        "parameters": {
+          "keys": [
+            "ctrl",
+            "l"
+          ]
+        }
+      },
+      {
+        "step_order": 3,
+        "action_type": "TYPE_TEXT",
+        "semantic_target": "URL Field",
+        "expected_state": "",
+        "parameters": {
+          "text": "youtube.com\n"
+        }
+      }
+    ],
+    "success_count": 10,
+    "created_at": "2026-09-11T22:06:47.312621",
+    "last_success": "2026-09-12T00:30:06.069462"
+  },
+  {
+    "id": "skill_a99a9095",
+    "name": "open setting and search for about section jisme computer ke ",
+    "goal_pattern": "open setting and search for about section jisme computer ke sarri information dikha jati hai",
+    "application": "open setting and search for about section jisme computer ke sarri information dikha jati hai - Google Search - Brave",
+    "steps": [
+      {
+        "step_order": 1,
+        "action_type": "CLICK",
+        "semantic_target": "Element at (1231, 1079)",
+        "expected_state": "'Element at (1231, 1079)' activated",
+        "parameters": {
+          "x": 1231,
+          "y": 1079
+        }
+      },
+      {
+        "step_order": 2,
+        "action_type": "CLICK",
+        "semantic_target": "Element at (1346, 1065)",
+        "expected_state": "'Element at (1346, 1065)' activated",
+        "parameters": {
+          "x": 1346,
+          "y": 1065
+        }
+      },
+      {
+        "step_order": 3,
+        "action_type": "CLICK",
+        "semantic_target": "Element at (327, 238)",
+        "expected_state": "'Element at (327, 238)' activated",
+        "parameters": {
+          "x": 327,
+          "y": 238
+        }
+      },
+      {
+        "step_order": 4,
+        "action_type": "CLICK",
+        "semantic_target": "Button/Text 'ecifications, rename PC, Winc'",
+        "expected_state": "'Button/Text 'ecifications, rename PC, Winc'' activated",
+        "parameters": {
+          "x": 758,
+          "y": 945
+        }
+      },
+      {
+        "step_order": 5,
+        "action_type": "CLICK",
+        "semantic_target": "Element at (1236, 1075)",
+        "expected_state": "'Element at (1236, 1075)' activated",
+        "parameters": {
+          "x": 1236,
+          "y": 1075
+        }
+      }
+    ],
+    "success_count": 4,
+    "created_at": "2026-09-11T22:11:15.681521",
+    "last_success": "2026-09-11T22:29:13.688240"
+  },
+  {
+    "id": "skill_c71843da",
+    "name": "Human Demonstrated: Test Move and Idle Compile",
+    "goal_pattern": "Test Move and Idle Compile",
+    "application": "AI Computer-Use Agent | Live Control (127.0.0.1:8000) - ai-computer-agent - Visual Studio Code",
+    "steps": [
+      {
+        "step_order": 1,
+        "action_type": "CLICK",
+        "semantic_target": "Element at (300, 400)",
+        "expected_state": "'Element at (300, 400)' activated",
+        "parameters": {
+          "x": 300,
+          "y": 400
+        }
+      }
+    ],
+    "success_count": 6,
+    "created_at": "2026-09-11T22:26:59.438231",
+    "last_success": "2026-09-12T00:30:06.516193"
+  },
+  {
+    "id": "skill_b6a6a9fe",
+    "name": "open setting search about section and open it",
+    "goal_pattern": "open setting search about section and open it",
+    "application": "Settings",
+    "steps": [
+      {
+        "step_order": 1,
+        "action_type": "PRESS_KEY",
+        "semantic_target": "Key tab",
+        "expected_state": "Key 'tab' pressed",
+        "parameters": {
+          "key": "tab"
+        }
+      }
+    ],
+    "success_count": 4,
+    "created_at": "2026-09-11T22:30:05.183074",
+    "last_success": "2026-09-11T22:31:32.044088"
+  },
+  {
+    "id": "skill_fc7b48d1",
+    "name": "open setting search \"about\" section and open it",
+    "goal_pattern": "open setting search \"about\" section and open it",
+    "application": "Settings",
+    "steps": [
+      {
+        "step_order": 1,
+        "action_type": "CLICK",
+        "semantic_target": "Element at (1326, 1050)",
+        "expected_state": "'Element at (1326, 1050)' activated",
+        "parameters": {
+          "x": 822,
+          "y": 821
+        }
+      },
+      {
+        "step_order": 2,
+        "action_type": "CLICK",
+        "semantic_target": "Element at (1919, 0)",
+        "expected_state": "'Element at (1919, 0)' activated",
+        "parameters": {
+          "x": 952,
+          "y": 776
+        }
+      },
+      {
+        "step_order": 3,
+        "action_type": "CLICK",
+        "semantic_target": "Button/Text 'Start Task'",
+        "expected_state": "'Button/Text 'Start Task'' activated",
+        "parameters": {
+          "x": 301,
+          "y": 65
+        }
+      },
+      {
+        "step_order": 4,
+        "action_type": "COMPLETE_TASK",
+        "semantic_target": "Demonstrated Skill Complete",
+        "expected_state": "",
+        "parameters": {
+          "result": "Successfully completed all steps of 'open setting search \"about\" section and open it'"
+        }
+      }
+    ],
+    "success_count": 8,
+    "created_at": "2026-09-11T22:32:17.405878",
+    "last_success": "2026-09-12T00:33:41.366854"
+  },
+  {
+    "id": "skill_901c9d2b",
+    "name": "Human Demonstrated: notepad kholo and type hello",
+    "goal_pattern": "notepad kholo and type hello",
+    "application": "Desktop",
+    "steps": [
+      {
+        "step_order": 1,
+        "action_type": "OPEN_APPLICATION",
+        "semantic_target": "Notepad",
+        "expected_state": "Notepad open",
+        "parameters": {
+          "command": "notepad"
+        }
+      },
+      {
+        "step_order": 2,
+        "action_type": "TYPE_TEXT",
+        "semantic_target": "Type Hello",
+        "expected_state": "Text entered",
+        "parameters": {
+          "text": "Hello World"
+        }
+      }
+    ],
+    "success_count": 4,
+    "created_at": "2026-09-11T22:39:01.521625",
+    "last_success": "2026-09-12T00:29:57.826600"
+  },
+  {
+    "id": "skill_214d0bf8",
+    "name": "Human Demonstrated: calc kholo",
+    "goal_pattern": "calc kholo",
+    "application": "Desktop",
+    "steps": [
+      {
+        "step_order": 1,
+        "action_type": "OPEN_APPLICATION",
+        "semantic_target": "Calculator",
+        "expected_state": "Calculator open",
+        "parameters": {
+          "command": "calc"
+        }
+      }
+    ],
+    "success_count": 10,
+    "created_at": "2026-09-11T22:39:01.533103",
+    "last_success": "2026-09-12T00:29:57.920277"
+  },
+  {
+    "id": "skill_83bc3cfe",
+    "name": "Human Demonstrated: submit form",
+    "goal_pattern": "submit form",
+    "application": "Chrome",
+    "steps": [
+      {
+        "step_order": 1,
+        "action_type": "CLICK",
+        "semantic_target": "Submit Button",
+        "expected_state": "Submitted",
+        "parameters": {
+          "x": 500,
+          "y": 600
+        }
+      }
+    ],
+    "success_count": 3,
+    "created_at": "2026-09-11T22:39:01.584527",
+    "last_success": "2026-09-12T00:29:04.024219"
+  },
+  {
+    "id": "skill_39c94618",
+    "name": "Human Demonstrated: Human Demonstrated Workflow",
+    "goal_pattern": "Human Demonstrated Workflow",
+    "application": "ERP system with WhatsApp AI integration for travel business - Claude - Google Chrome",
+    "steps": [
+      {
+        "step_order": 1,
+        "action_type": "DOUBLE_CLICK",
+        "semantic_target": "Double Click on Button/Text 'Home'",
+        "expected_state": "'Button/Text 'Home'' double-click opened",
+        "parameters": {
+          "x": 100,
+          "y": 200
+        }
+      },
+      {
+        "step_order": 2,
+        "action_type": "PRESS_KEY",
+        "semantic_target": "Key win",
+        "expected_state": "Key 'win' pressed",
+        "parameters": {
+          "key": "win"
+        }
+      }
+    ],
+    "success_count": 2,
+    "created_at": "2026-09-11T22:39:33.099576",
+    "last_success": "2026-09-12T00:29:58.396207"
+  },
+  {
+    "id": "skill_fe2ee15f",
+    "name": "open chrome and usme accounts.shreeshubhtravel.com webiste o",
+    "goal_pattern": "open chrome and usme accounts.shreeshubhtravel.com webiste open karo and usme username 1604as ans password 123 enter karo and login karo after ward daily ledger mai tab mai jao and usko open karo plus new tab open karo and usme softly song play karo",
+    "application": "Google Antigravity — AI Agent Platform for Coding & Work - Google Chrome",
+    "steps": [
+      {
+        "step_order": 1,
+        "action_type": "PRESS_KEY",
+        "semantic_target": "Key tab",
+        "expected_state": "Key 'tab' pressed",
+        "parameters": {
+          "key": "tab"
+        }
+      },
+      {
+        "step_order": 2,
+        "action_type": "CLICK",
+        "semantic_target": "Element at (946, 924)",
+        "expected_state": "'Element at (946, 924)' activated",
+        "parameters": {
+          "x": 946,
+          "y": 924
+        }
+      },
+      {
+        "step_order": 3,
+        "action_type": "CLICK",
+        "semantic_target": "Element at (957, 953)",
+        "expected_state": "'Element at (957, 953)' activated",
+        "parameters": {
+          "x": 957,
+          "y": 953
+        }
+      },
+      {
+        "step_order": 4,
+        "action_type": "PRESS_KEY",
+        "semantic_target": "Key tab",
+        "expected_state": "Key 'tab' pressed",
+        "parameters": {
+          "key": "tab"
+        }
+      },
+      {
+        "step_order": 5,
+        "action_type": "PRESS_KEY",
+        "semantic_target": "Key tab",
+        "expected_state": "Key 'tab' pressed",
+        "parameters": {
+          "key": "tab"
+        }
+      },
+      {
+        "step_order": 6,
+        "action_type": "PRESS_KEY",
+        "semantic_target": "Key tab",
+        "expected_state": "Key 'tab' pressed",
+        "parameters": {
+          "key": "tab"
+        }
+      },
+      {
+        "step_order": 7,
+        "action_type": "CLICK",
+        "semantic_target": "Element at (459, 74)",
+        "expected_state": "'Element at (459, 74)' activated",
+        "parameters": {
+          "x": 459,
+          "y": 74
+        }
+      },
+      {
+        "step_order": 8,
+        "action_type": "PRESS_KEY",
+        "semantic_target": "Key tab",
+        "expected_state": "Key 'tab' pressed",
+        "parameters": {
+          "key": "tab"
+        }
+      },
+      {
+        "step_order": 9,
+        "action_type": "CLICK",
+        "semantic_target": "Element at (793, 555)",
+        "expected_state": "'Element at (793, 555)' activated",
+        "parameters": {
+          "x": 793,
+          "y": 555
+        }
+      },
+      {
+        "step_order": 10,
+        "action_type": "CLICK",
+        "semantic_target": "Element at (434, 103)",
+        "expected_state": "'Element at (434, 103)' activated",
+        "parameters": {
+          "x": 434,
+          "y": 103
+        }
+      },
+      {
+        "step_order": 11,
+        "action_type": "CLICK",
+        "semantic_target": "Element at (787, 565)",
+        "expected_state": "'Element at (787, 565)' activated",
+        "parameters": {
+          "x": 787,
+          "y": 565
+        }
+      }
+    ],
+    "success_count": 2,
+    "created_at": "2026-12-18T23:48:25.996070",
+    "last_success": "2026-12-18T23:54:09.860351"
+  },
+  {
+    "id": "skill_65f3b0c2",
+    "name": "open chrome and search for computer vision datasets",
+    "goal_pattern": "open chrome and search for computer vision datasets",
+    "application": "Computer Vision Datasets - GeeksforGeeks - Google Chrome",
+    "steps": [
+      {
+        "step_order": 1,
+        "action_type": "PRESS_KEY",
+        "semantic_target": "Key tab",
+        "expected_state": "Key 'tab' pressed",
+        "parameters": {
+          "key": "tab"
+        }
+      },
+      {
+        "step_order": 2,
+        "action_type": "PRESS_KEY",
+        "semantic_target": "Key tab",
+        "expected_state": "Key 'tab' pressed",
+        "parameters": {
+          "key": "tab"
+        }
+      },
+      {
+        "step_order": 3,
+        "action_type": "PRESS_KEY",
+        "semantic_target": "Key tab",
+        "expected_state": "Key 'tab' pressed",
+        "parameters": {
+          "key": "tab"
+        }
+      },
+      {
+        "step_order": 4,
+        "action_type": "PRESS_KEY",
+        "semantic_target": "Key tab",
+        "expected_state": "Key 'tab' pressed",
+        "parameters": {
+          "key": "tab"
+        }
+      },
+      {
+        "step_order": 5,
+        "action_type": "COMPLETE_TASK",
+        "semantic_target": "Demonstrated Skill Complete",
+        "expected_state": "",
+        "parameters": {
+          "result": "Successfully completed all steps of 'open chrome and search for computer vision datasets'"
+        }
+      }
+    ],
+    "success_count": 4,
+    "created_at": "2026-12-18T23:51:12.994332",
+    "last_success": "2026-12-18T23:53:13.322690"
+  },
+  {
+    "id": "skill_57a69d99",
+    "name": "open brave",
+    "goal_pattern": "open brave",
+    "application": "New Tab - Brave",
+    "steps": [
+      {
+        "step_order": 1,
+        "action_type": "OPEN_APPLICATION",
+        "semantic_target": "Brave Application",
+        "expected_state": "brave opened",
+        "parameters": {
+          "command": "brave"
+        }
+      },
+      {
+        "step_order": 2,
+        "action_type": "WAIT",
+        "semantic_target": "App Initialization",
+        "expected_state": "App active",
+        "parameters": {
+          "seconds": 0.4
+        }
+      },
+      {
+        "step_order": 3,
+        "action_type": "COMPLETE_TASK",
+        "semantic_target": "Task Complete",
+        "expected_state": "Done",
+        "parameters": {
+          "result": "Successfully executed task: open brave"
+        }
+      }
+    ],
+    "success_count": 1,
+    "created_at": "2026-12-18T23:54:46.621124",
+    "last_success": "2026-12-18T23:54:46.621163"
+  },
+  {
+    "id": "skill_dcdb12d1",
+    "name": "open brave and check which tab playing music",
+    "goal_pattern": "open brave and check which tab playing music",
+    "application": "New Tab - Brave",
+    "steps": [
+      {
+        "step_order": 1,
+        "action_type": "OPEN_APPLICATION",
+        "semantic_target": "",
+        "expected_state": "Brave browser window is open",
+        "parameters": {
+          "command": "brave"
+        }
+      },
+      {
+        "step_order": 2,
+        "action_type": "HOTKEY",
+        "semantic_target": "brave",
+        "expected_state": "Active tab changed",
+        "parameters": {
+          "keys": [
+            "ctrl",
+            "tab"
+          ]
+        }
+      },
+      {
+        "step_order": 3,
+        "action_type": "HOTKEY",
+        "semantic_target": "Brave",
+        "expected_state": "Active tab changed",
+        "parameters": {
+          "keys": [
+            "ctrl",
+            "tab"
+          ]
+        }
+      },
+      {
+        "step_order": 4,
+        "action_type": "HOTKEY",
+        "semantic_target": "brave",
+        "expected_state": "tab_list_open",
+        "parameters": {
+          "keys": [
+            "ctrl",
+            "shift",
+            "a"
+          ]
+        }
+      },
+      {
+        "step_order": 5,
+        "action_type": "HOTKEY",
+        "semantic_target": "brave",
+        "expected_state": "tab_list_open",
+        "parameters": {
+          "keys": [
+            "ctrl",
+            "shift",
+            "a"
+          ]
+        }
+      },
+      {
+        "step_order": 6,
+        "action_type": "HOTKEY",
+        "semantic_target": "brave",
+        "expected_state": "Active tab with audio indicator",
+        "parameters": {
+          "keys": [
+            "ctrl",
+            "tab"
+          ]
+        }
+      },
+      {
+        "step_order": 7,
+        "action_type": "COMPLETE_TASK",
+        "semantic_target": "Goal Completed",
+        "expected_state": "",
+        "parameters": {
+          "result": "Goal 'open brave and check which tab playing music' completed successfully."
+        }
+      }
+    ],
+    "success_count": 1,
+    "created_at": "2026-12-18T23:55:28.357114",
+    "last_success": "2026-12-18T23:55:28.357136"
+  }
+]
