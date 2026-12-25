@@ -162,4 +162,4 @@ Tests cover karte hain:
 
 1. **Instant Stop Button**: Web dashboard par hamesha ek prominent `STOP` button hota hai jo turant saare mouse aur keyboard actions halt kar deta hai.
 2. **Corner Failsafe**: PyAutoGUI ka default failsafe active hai—agar aap cursor ko screen ke kisi bhi corner me tezi se le jayenge, agent turant interrupt ho jayega.
-3. **Sensitive Action Prompt**: Sensitive actions (file deletion, passwords, financial actions) par execution pause ho jata hai jab tak aap dashboard ya terminal se **APPROVE** nahi karte...
+3. **Sensitive Action Prompt**: Sensitive actions (file deletion, passwords, financial actions) par execution pause ho jata hai jab tak aap dashboard ya terminal se **APPROVE** nahi karte.
